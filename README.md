@@ -1,24 +1,32 @@
-Engineering materials
-====
+# Engineering Materials
 
-This repository contains engineering materials of a self-driven vehicle's model participating in the WRO Future Engineers competition in the season 2021.
+This repository contains engineering materials and documentation for the autonomous vehicle developed for the **WRO Future Engineers 2021** competition season.
+
+## Repository History & Current Version 🔗
+
+This is the original repository where the project was developed and published under my previous GitHub account.
+
+To preserve and showcase the project as part of my current engineering portfolio, an independent copy is also maintained under my current GitHub account.
+
+- **Original repository:** [Ibraheem-Moalla/wro2021-fe-template](https://github.com/Ibraheem-Moalla/wro2021-fe-template)
+- **Current repository:** [moallaib/wro2021-fe-template]([https://github.com/moallaib/wro2021-fe-template](https://github.com/moallaib/WRO2021_FutureEngineers_3rdPlaceInternationally)
+
+The new repository preserves the original Git commit history and commit authorship, while allowing independent maintenance and further documentation.
+
+This original repository remains publicly available as the historical record of the project.
 
 ## Content
 
-* `photos` contains 6 photos of the vehicle (from every side, from top and bottom)
-* `schemes` contains one or several schematic diagrams in form of JPEG, PNG or PDF of the electromechanical components illustrating all the elements (electronic components and motors) used in the vehicle and how they connect to each other.
-* `src` contains code of control software for all components which were programmed to participate in the competition
-* `models` is for the files for models used by 3D printers, laser cutting machines and CNC machines to produce the vehicle elements. If there is nothing to add to this location, the directory can be removed.
-* `other` is for other files which can be used to understand how to prepare the vehicle for the competition. It may include documentation how to connect to a SBC/SBM and upload files there, datasets, hardware specifications, communication protocols descriptions etc. If there is nothing to add to this location, the directory can be removed.
+- `photos/` – Photographs of the vehicle from different sides, including top and bottom views.
+- `schemes/` – Electrical and electromechanical schematic diagrams illustrating the electronic components, motors, sensors, and their connections.
+- `src/` – Source code for the vehicle's control software and competition-related functionality.
+- `models/` – 3D models and manufacturing files used for 3D printing, laser cutting, and CNC machining of vehicle components.
+- `other/` – Additional engineering documentation, hardware specifications, datasets, communication protocols, and supporting materials.
 
 ## Introduction
 
-_This part must be filled by participants with the technical clarifications about the code: which modules the code consists of, how they are related to the electromechanical components of the vehicle, and what is the process to build/compile/upload the code to the vehicle’s controllers._
+This repository documents the engineering work behind our autonomous vehicle, including its mechanical design, electrical architecture, embedded systems, and control software.
 
-## How to prepare the repo based on the template
+The project was developed for the WRO Future Engineers 2021 competition, where we represented Syria at the International Final in Germany and achieved **3rd place internationally**.
 
-_Remove this section before the first commit to the repository_
-
-1. Clone this repo by using the `git clone` functionality.
-2. Remove `.git` directory
-3. [Initialize a new public repository on GitHub](https://github.com/new) by following instructions from "create a new repository on the command line" section (appeared after pressing "Create repository" button).
+For the latest project documentation and portfolio presentation, please visit the [current repository](https://github.com/moallaib/wro2021-fe-template).
