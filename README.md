@@ -9,7 +9,7 @@ This is the original repository where the project was developed and published un
 To preserve and showcase the project as part of my current engineering portfolio, an independent copy is also maintained under my current GitHub account.
 
 - **Original repository:** [Ibraheem-Moalla/wro2021-fe-template](https://github.com/Ibraheem-Moalla/wro2021-fe-template)
-- **Current repository:** [moallaib/wro2021-fe-template]([https://github.com/moallaib/wro2021-fe-template](https://github.com/moallaib/WRO2021_FutureEngineers_3rdPlaceInternationally)
+- **Current repository:** [moallaib/wro2021-fe-template](https://github.com/moallaib/WRO2021_FutureEngineers_3rdPlaceInternationally)
 
 The new repository preserves the original Git commit history and commit authorship, while allowing independent maintenance and further documentation.
 
